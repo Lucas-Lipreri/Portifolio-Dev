@@ -1,4 +1,8 @@
-section {
+section,
+#intro,
+#info-title,
+#avatar,
+#title {
   position: relative;
   min-width: 100vh;
 
@@ -19,34 +23,69 @@ section {
   }
 
   #avatar {
+    margin-top: 60px;
     width: 112px;
     height: 112px;
-    position: relative;
-    display: inline-block;
 
-    #photo img {
-      display: block;
-      width: 88px;
+    border-radius: 50%;
+    box-sizing: border-box;
+
+    #photo {
+      position: relative;
+      width: 96px;
+      height: 96px;
+      padding: 2px;
+      border: 2px solid #E3646E;
       border-radius: 50%;
-    }
 
-    #icon {
-      position: absolute;
-      bottom: 0;
-      right: 0;
-      width: 32px;
-      height: 32px;
+      img:first-child {
+        width: 88px;
+        height: 88px;
+        object-fit: cover;
+        border-radius: 50%;
+      }
+
+      #icon {
+        position: absolute;
+        width: 32px;
+        height: 32px;
+        bottom: 0;
+        right: 0;
+      }
     }
   }
 
-  #icon {
-    z-index: 1;
-    position: absolute;
+  #info-title {
+    margin-top: 56px;
+    text-align: center;
+    max-width: 680px;
+    gap: 20px;
 
-
-    width: 32px;
-    height: 32px;
+    #title {
+      gap: 8px;
+    }
   }
 
+  #tags {
+    margin-top: 80px;
+    display: flex;
+    gap: 8px;
+    border-radius: 50%;
 
+    img {
+      width: 24px;
+      height: 24px;
+    }
+
+    .tech {
+      width: 114px;
+      height: 40px;
+      background-color: var(--gray-400);
+      gap: 4px;
+    }
+  }
+
+  #next-page {
+    margin-top: 94px;
+  }
 }
