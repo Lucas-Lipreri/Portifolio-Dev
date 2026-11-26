@@ -15,7 +15,7 @@ section,
 #introduction {
   height: 750px;
 
-  .header-background {
+  .introduction-background {
     background-image: url(assets/images/Background_Intro.png);
   }
 
@@ -87,4 +87,17 @@ section,
   #next-page {
     margin-top: 94px;
   }
+}
+
+#my-projects-title {
+  padding: 72px 0px 0px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#my-projects-title h2 {
+  padding-bottom: 8px;
 }

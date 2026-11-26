@@ -40,6 +40,8 @@ body {
 
     color: var(--gray-200);
     font-family: var(--text-font-family);
+
+    background-color: var(--gray-500);
 }
 
 h1 {
@@ -48,6 +50,10 @@ h1 {
 
 h2 {
     font: var(--subtitle);
+}
+
+h3 {
+    font: var(--title-md);
 }
 
 p {
