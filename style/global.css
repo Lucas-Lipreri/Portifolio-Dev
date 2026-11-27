@@ -56,6 +56,10 @@ h3 {
     font: var(--title-md);
 }
 
+h4 {
+    font: var(--title-sm);
+}
+
 p {
     font: var(--text-sm);
     color: var(--gray-300);
