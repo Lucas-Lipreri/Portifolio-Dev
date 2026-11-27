@@ -32,6 +32,7 @@
 
     /* colors */
     --main-red: #E3646E;
+    --main-purple: #BB72E9;
 }
 
 body {
@@ -67,6 +68,10 @@ p {
 
 .color-red {
     color: var(--main-red);
+}
+
+.color-purple {
+    color: var(--main-purple);
 }
 
   .background {
