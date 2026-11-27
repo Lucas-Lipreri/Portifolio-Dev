@@ -189,10 +189,35 @@ figcaption {
     gap: 24px;
     grid-template-columns: 400px;
     overflow: hidden;
+    margin: 48px 0 200px;
 
     a {
+      border-radius: 8px;
+      padding: 20px;
       height: 68px;
-      color: var(--gray-400);
+      color: var(--gray-200);
+      background-color: var(--gray-400);
+      text-decoration: none;
+
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      img {
+        width: 20px;
+        height: 20px;
+      }
+
+      span {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+
+        img {
+          width: 20px;
+          height: 20px;
+        }
+      }
     }
   }
 }
