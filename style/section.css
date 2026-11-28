@@ -16,7 +16,7 @@ section,
   height: 750px;
 
   .introduction-background {
-    background-image: url(assets/images/Background_Intro.png);
+    background-image: url(assets/Images/Background_Intro.png);
   }
 
   #avatar {
@@ -172,7 +172,7 @@ figcaption {
 
 #contact {
   .contact-background {
-    background-image: url(assets/images/Background_Contacts.png);
+    background-image: url(assets/Images/Background_Contacts.png);
   }
 
   header {
